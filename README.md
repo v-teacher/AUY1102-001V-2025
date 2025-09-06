@@ -1,4 +1,4 @@
-# SIGLA ASIGNATURA - NOMBRE ASIGNATURA
+# AUY1102 - CICLO DE VIDA DEL SOFTWARE I
 
 <p align="left" style="text-align:left;">
   <a href="https://www.duoc.cl/">
@@ -6,11 +6,9 @@
   </a>
 </p>
 
-# NOMBRE DE ACTIVIDAD
+# ANTECEDENTES GENERALES
 
-## ANTECEDENTES GENERALES
-
-Esta guía tiene como objetivo ...
+Actividades para el curso
 
 ## REQUERIMIENTOS PARA ESTA ACTIVIDAD
 
@@ -22,7 +20,7 @@ Esta actividad consiste en ...
 
 ## CONTRIBUCIONES
 
-Contribuciones son bienvenidas! Revisa nuestra [Guía de Contribuciones](./docs/contributors.md)
+Contribuciones son bienvenidas! Revisa nuestra [Guía de Contribuciones](./docs/CONTRIBUTING.md)
 
 ## CÓDIGO DE CONDUCTA
 
