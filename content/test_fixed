@@ -1,0 +1,2 @@
+    "test": "jest",
+    "test:unit": "nyc -r html -r text-summary jest",
