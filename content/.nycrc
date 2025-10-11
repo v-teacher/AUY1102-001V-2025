@@ -1,0 +1,8 @@
+{
+  "all": true,
+  "include": ["src/**/*.{ts,js}"],
+  "exclude": ["**/*.test.*", "test/**", "**/__tests__/**"],
+  "extension": [".ts", ".js"],
+  "reporter": ["html", "text-summary"],
+  "cache": false
+}
