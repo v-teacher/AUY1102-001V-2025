@@ -12,7 +12,7 @@ Actividades para el curso
 
 ## REQUERIMIENTOS PARA ESTA ACTIVIDAD
 
-Para el desarrollo de esta actividad se requiere ...
+Para el desarrollo de esta actividad se requiere 
 
 ## DESARROLLO DE ACTIVIDAD
 
