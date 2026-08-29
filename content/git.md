@@ -182,6 +182,11 @@ tar -xvf delta-0.18.2-x86_64-unknown-linux-musl.tar.gz
 sudo mv delta-0.18.2-x86_64-unknown-linux-musl/delta /usr/local/bin/
 rm -rf delta-0.18.2-x86_64-unknown-linux-musl*
 delta --version
+
+git config --global core.pager "delta"
+git config --global interactive.diffFilter "delta --color-only"
+git config --global delta.navigate true
+git config --global merge.conflictstyle zdiff3
 ```
 
 * Alice thinks that maybe it would be more interesting to leave the description of Tim to the imaganation of the reader, so he goes back in time to the previous revision
