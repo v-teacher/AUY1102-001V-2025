@@ -155,6 +155,9 @@ git show HEAD~1:chapter-01.md
 * She decides that a more fancy diff tool would provide better feedback, so she configures `delta`
 
 ```bash
+```
+
+```bash
 wget -P /tmp https://github.com/dandavison/delta/releases/download/0.15.1/git-delta_0.15.1_amd64.deb
 sudo dpkg -i /tmp/git-delta_0.15.1_amd64.deb
 delta --version
@@ -169,6 +172,16 @@ git config merge.conflictstyle diff3
 git config diff.colorMoved default
 
 git show
+```
+
+* Alternative to delta
+
+```bash
+curl -LO https://github.com/dandavison/delta/releases/download/0.18.2/delta-0.18.2-x86_64-unknown-linux-musl.tar.gz
+tar -xvf delta-0.18.2-x86_64-unknown-linux-musl.tar.gz
+sudo mv delta-0.18.2-x86_64-unknown-linux-musl/delta /usr/local/bin/
+rm -rf delta-0.18.2-x86_64-unknown-linux-musl*
+delta --version
 ```
 
 * Alice thinks that maybe it would be more interesting to leave the description of Tim to the imaganation of the reader, so he goes back in time to the previous revision
