@@ -13,8 +13,10 @@ To get started, they'll need to set up a Git repository for the book. This will 
 *Note: this tutorial assumes you have access to both `git` and `ed` commands. If it is not true, feel free to install them:
 
 ```bash
-sudo apt update
-sudo apt install -y git ed
+sudo dnf update -y
+sudo dnf install git -y
+sudo dnf install ed -y
+git --version
 ```
 
 ## Alice: repo initialization
